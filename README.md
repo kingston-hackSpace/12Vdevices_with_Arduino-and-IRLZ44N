@@ -55,11 +55,15 @@ You will need:
 ---
 ## DIAGRAM
 
-⚠️ IMPORTANT: MOSFET pins are not interchangeable. 
+⚠️ IMPORTANT: MOSFET pins are not interchangeable. Before wiring, check that your transistor has been place correctly. 
 
-Follow [this MOSFET diagram BEFORE WIRING](https://github.com/kingston-hackSpace/12V_devices_with_Arduino/blob/main/IRLZ44N.png)
+---------
 
-See [wiring diagram here](https://github.com/kingston-hackSpace/12V_devices_with_Arduino/blob/main/12V_device_bb.png)
+<img src="IRLZ44N.png" width="300">
+
+---------
+<img src="12V_device_bb.png" width="600">
+
 
 ---
 ### SAFETY NOTE
