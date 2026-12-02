@@ -62,7 +62,7 @@ You will need:
 <img src="IRLZ44N.png" width="300">
 
 ---------
-<img src="12V_device_bb.png" width="600">
+<img src="12V_device_bb.png" width="700">
 
 
 ---
